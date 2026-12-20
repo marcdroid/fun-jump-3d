@@ -1,6 +1,6 @@
 # Fun Jump 3D
 
-*English first, deutsche Fassung weiter unten.*
+Hello! This is Fun Jump 3D. ツ
 
 **Play:** https://marcdroid.github.io/fun-jump-3d/
 
@@ -23,6 +23,7 @@ Fun Jump 3D is open, for free, and with no ads. You can play it offline as well 
 - **Weather and time of day:** rain, snow, thunderstorms, sandstorms and auroras, with day and night.
 - **Visual styles:** Original, Anime (watercolor), Clay, Retro 8-bit (green handheld palette) and Pixel (black and white, light by day, dark at night), switchable in the settings.
 - **Sound, music for every world, animal voices and vibration,** all switchable. Also: graphics Auto/Low/Standard/High, large text, high contrast, reduced motion, 8 languages (English, German, French, Indonesian, Japanese, Russian, Spanish, Chinese), and it works offline.
+- **Maybe bugs ツ**
 
 ## Run it yourself
 
@@ -48,56 +49,5 @@ The fonts are embedded in `index.html`, so the game needs no network access.
 The game code is released under the [MIT License](LICENSE). The libraries and fonts listed above keep their own licenses.
 
 ## Author
-
-Marc Napitupulu · Version 1.0.0_2612 · [GitHub](https://github.com/marcdroid)
-
----
-
-# Fun Jump 3D (Deutsch)
-
-**Spielen:** https://marcdroid.github.io/fun-jump-3d/
-
-Fun Jump 3D ist ein farbenfroher 3D-Endlosläufer, inspiriert vom Chrome-Dino-Spiel. Wähle dein Tier und die Fellfarbe, such dir eine Welt aus und lauf so weit du kannst: Springe über Autos, Felsen, Kisten, Lavabrocken oder Anker und ducke dich unter fliegenden Vögeln, Ufos, Phönixen oder Quallen, während das Tempo immer weiter steigt. Unterwegs sammelst du Objekte und Sterne.
-
-Wähle aus vielen Tieren und Welten, kleide dein Tier mit Accessoires ein, stelle Schwierigkeit, Wetter und Tageszeit ein oder schalte in den Chill-Modus und genieße einfach den Lauf, in deiner bevorzugten Sprache.
-
-Fun Jump 3D ist offen, kostenlos und werbefrei. Du kannst es offline spielen und auch ohne Installation direkt im Browser auf vielen verschiedenen Geräten.
-
-## Funktionen
-
-- **11 Welten:** Wiese, Wüste, Großstadt, Dschungel, Berge, Meer, Tunnel, Mars, Mond, Vulkan und Unterwasser. Wähle eine aus oder nimm Zufall mit fließenden Nebel-Übergängen zwischen den Welten.
-- **11 Tiere** plus Zufall, jedes mit eigenem Laut und in jeder Fellfarbe, die du magst.
-- **Punkte, Bestwert und drei Schwierigkeitsstufen:** Entspannt, Normal und Profi.
-- **Sammelobjekte:** jede Welt hat ihre eigenen, zum Beispiel Pilze, Goldmünzen, Bananen, Kristalle, Muscheln und Perlen. Mit Ketten gibt es Combos.
-- **Power-ups:** Schild, Magnet und Zeitlupe.
-- **Garderobe:** Mit Sternen kaufst du Accessoires: Brille, Cap, Hut, Schal, Sneaker, Jeans, Hoodie und Raumanzug.
-- **Erfolge und Statistik** findest du hinter dem Pokal-Button.
-- **Chill-Modus:** keine Punkte, Sammelobjekte oder Erfolge. Hindernisse bleiben, Treffer sind aber harmlos, du genießt einfach den Lauf.
-- **Wetter und Tageszeit:** Regen, Schnee, Gewitter, Sandsturm und Polarlichter, mit Tag und Nacht.
-- **Grafikstile:** Original, Anime (Aquarell), Knete, Retro 8-Bit (grüne Handheld-Farbpalette) und Pixel (Schwarz/Weiß, tagsüber hell, nachts dunkel), umschaltbar in den Einstellungen.
-- **Sound, Musik für jede Welt, Tierstimmen und Vibration,** alles abschaltbar. Außerdem: Grafik Auto/Niedrig/Standard/Hoch, große Schrift, hoher Kontrast, weniger Bewegung, 8 Sprachen (Englisch, Deutsch, Französisch, Indonesisch, Japanisch, Russisch, Spanisch, Chinesisch), und es läuft offline.
-
-## Selbst ausführen
-
-Das ganze Spiel ist eine einzige Datei, `index.html`. Öffne sie im Browser oder hoste das Repository mit GitHub Pages (Settings → Pages → Branch `main`, Ordner `/ (root)`). Es braucht keinen Build und keine Installation. Fortschritt, Bestwert und Einstellungen werden nur in deinem eigenen Browser gespeichert.
-
-## KI-Nutzung
-
-Dieses Spiel wurde mithilfe von KI erstellt. Der Code, die 3D-Modelle und das Design wurden mit Claude von Anthropic generiert und im Gespräch Schritt für Schritt verfeinert.
-
-## Bibliotheken & Lizenzen
-
-- **three.js** r128: MIT License, © three.js authors
-- **Fredoka:** SIL Open Font License 1.1, © The Fredoka Project Authors
-- **VT323:** SIL Open Font License 1.1, © The VT323 Project Authors
-- **Press Start 2P:** SIL Open Font License 1.1, © The Press Start 2P Project Authors
-
-Die Schriften sind in `index.html` eingebettet, das Spiel braucht also keinen Netzzugriff.
-
-## Lizenz
-
-Der Spielcode steht unter der [MIT-Lizenz](LICENSE). Die oben genannten Bibliotheken und Schriften behalten ihre eigenen Lizenzen.
-
-## Autor
 
 Marc Napitupulu · Version 1.0.0_2612 · [GitHub](https://github.com/marcdroid)
