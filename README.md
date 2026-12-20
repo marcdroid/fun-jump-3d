@@ -43,6 +43,10 @@ This game was created with the help of AI. The code, the 3D models and the desig
 
 The fonts are embedded in `index.html`, so the game needs no network access.
 
+## License
+
+The game code is released under the [MIT License](LICENSE). The libraries and fonts listed above keep their own licenses.
+
 ## Author
 
 Marc Napitupulu · Version 1.0.0_2612 · [GitHub](https://github.com/marcdroid)
@@ -89,6 +93,10 @@ Dieses Spiel wurde mithilfe von KI erstellt. Der Code, die 3D-Modelle und das De
 - **Press Start 2P:** SIL Open Font License 1.1, © The Press Start 2P Project Authors
 
 Die Schriften sind in `index.html` eingebettet, das Spiel braucht also keinen Netzzugriff.
+
+## Lizenz
+
+Der Spielcode steht unter der [MIT-Lizenz](LICENSE). Die oben genannten Bibliotheken und Schriften behalten ihre eigenen Lizenzen.
 
 ## Autor
 
